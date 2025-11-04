@@ -1,0 +1,68 @@
+<|"Notebook" -> <|"Controller" -> "1a84eadd-278f-4137-a15f-5ff7f992909f", 
+   "FocusedCell" -> CoffeeLiqueur`Notebook`Cells`CellObj[
+     CoffeeLiqueur`Notebook`Cells`CellObj`$190], "HaveToSaveAs" -> True, 
+   "MessangerChannel" -> Messanger, "ModalsChannel" -> 
+    "03311122-e266-41fc-b7b7-184ffec48b57", "Objects" -> <||>, 
+   "Path" -> "C:\\math_packeg\\new.wln", "PublicFields" -> {"Properties"}, 
+   "Quick" -> True, "Symbols" -> <||>, "TOC" -> {}|>, 
+ "Cells" -> {<|"Data" -> "NSolve[x^3-x+1]", "Display" -> "codemirror", 
+    "Hash" -> "bc379d08-14ad-4464-915a-695dec47ad16", "Invisible" -> False, 
+    "MetaOnly" -> False, "Props" -> <||>, "PublicFields" -> {"Properties"}, 
+    "State" -> "Idle", "Type" -> "Input", "UID" -> Null, 
+    "Notebook" -> "98aacd3b-3c11-4a3a-b657-51a2124fb769"|>, 
+   <|"Data" -> "{{x->-1.324717957244746`},{x->0.662358978622373` \
+-0.5622795120623012` I},{x->0.662358978622373` +0.5622795120623012` I}}", 
+    "Display" -> "codemirror", "Hash" -> 
+     "0997ad7d-b31d-4fa6-aedc-1a8835436a85", "Invisible" -> False, 
+    "MetaOnly" -> False, "Props" -> <||>, "PublicFields" -> {"Properties"}, 
+    "State" -> "Idle", "Type" -> "Input", "UID" -> Null, 
+    "Notebook" -> "98aacd3b-3c11-4a3a-b657-51a2124fb769"|>, 
+   <|"Data" -> "a = {{6, 1, 1}, {4, -2, 5}, {2, 8, 7}}", 
+    "Display" -> "codemirror", "Hash" -> 
+     "b35a8615-ed73-4990-96c5-092a9d08203c", "Invisible" -> False, 
+    "MetaOnly" -> False, "Props" -> <||>, "PublicFields" -> {"Properties"}, 
+    "State" -> "Idle", "Type" -> "Input", "UID" -> Null, 
+    "Notebook" -> "98aacd3b-3c11-4a3a-b657-51a2124fb769"|>, 
+   <|"Data" -> "{{6,1,1},{4,-2,5},{2,8,7}}", "Display" -> "codemirror", 
+    "Hash" -> "9f21c74a-e8a3-49de-9675-42cb338ebad3", "Invisible" -> False, 
+    "MetaOnly" -> False, "Props" -> <||>, "PublicFields" -> {"Properties"}, 
+    "State" -> "Idle", "Type" -> "Output", "UID" -> Null, 
+    "Notebook" -> "98aacd3b-3c11-4a3a-b657-51a2124fb769"|>, 
+   <|"Data" -> "MatrixRank[a]", "Display" -> "codemirror", 
+    "Hash" -> "75ba6989-0385-441b-957c-83c1daecd7bf", "Invisible" -> False, 
+    "MetaOnly" -> False, "Props" -> <||>, "PublicFields" -> {"Properties"}, 
+    "State" -> "Idle", "Type" -> "Input", "UID" -> Null, 
+    "Notebook" -> "98aacd3b-3c11-4a3a-b657-51a2124fb769"|>, 
+   <|"Data" -> "3", "Display" -> "codemirror", 
+    "Hash" -> "c3e86daf-cb99-4b00-adf1-44e81def1047", "Invisible" -> False, 
+    "MetaOnly" -> False, "Props" -> <||>, "PublicFields" -> {"Properties"}, 
+    "State" -> "Idle", "Type" -> "Output", "UID" -> Null, 
+    "Notebook" -> "98aacd3b-3c11-4a3a-b657-51a2124fb769"|>, 
+   <|"Data" -> "Inverse[a] // MatrixForm", "Display" -> "codemirror", 
+    "Hash" -> "e8ff5ed2-2863-49b0-b2fc-7e90f41c71cd", "Invisible" -> False, 
+    "MetaOnly" -> False, "Props" -> <||>, "PublicFields" -> {"Properties"}, 
+    "State" -> "Idle", "Type" -> "Input", "UID" -> Null, 
+    "Notebook" -> "98aacd3b-3c11-4a3a-b657-51a2124fb769"|>, 
+   <|"Data" -> "(*GB[*){{(*FB[*)((3)(*,*)/(*,*)(17))(*]FB*)(*|*),(*|*)-(*FB[*\
+)((1)(*,*)/(*,*)(306))(*]FB*)(*|*),(*|*)-(*FB[*)((7)(*,*)/(*,*)(306))(*]FB*)}\
+(*||*),(*||*){(*FB[*)((1)(*,*)/(*,*)(17))(*]FB*)(*|*),(*|*)-(*FB[*)((20)(*,*)\
+/(*,*)(153))(*]FB*)(*|*),(*|*)(*FB[*)((13)(*,*)/(*,*)(153))(*]FB*)}(*||*),(*|\
+|*){-(*FB[*)((2)(*,*)/(*,*)(17))(*]FB*)(*|*),(*|*)(*FB[*)((23)(*,*)/(*,*)(153\
+))(*]FB*)(*|*),(*|*)(*FB[*)((8)(*,*)/(*,*)(153))(*]FB*)}}(*||*)(*1:eJxTTMoPSm\
+NkYGAo5gUSYZmp5S6pyflFiSX5RcFsQBHfxJKizAoAs04KOA==*)(*]GB*)", 
+    "Display" -> "codemirror", "Hash" -> 
+     "2a5318d8-8d01-4a73-a47c-7005fa372820", "Invisible" -> False, 
+    "MetaOnly" -> False, "Props" -> <||>, "PublicFields" -> {"Properties"}, 
+    "State" -> "Idle", "Type" -> "Output", "UID" -> Null, 
+    "Notebook" -> "98aacd3b-3c11-4a3a-b657-51a2124fb769"|>, 
+   <|"Data" -> "Det[a]", "Display" -> "codemirror", 
+    "Hash" -> "a8a6d5c8-01ca-492c-9a91-b09758a66dcb", "Invisible" -> False, 
+    "MetaOnly" -> False, "Props" -> <||>, "PublicFields" -> {"Properties"}, 
+    "State" -> "Idle", "Type" -> "Input", "UID" -> Null, 
+    "Notebook" -> "98aacd3b-3c11-4a3a-b657-51a2124fb769"|>, 
+   <|"Data" -> "-306", "Display" -> "codemirror", 
+    "Hash" -> "986f29a2-b2bb-432e-aadf-db0dc43b6625", "Invisible" -> False, 
+    "MetaOnly" -> False, "Props" -> <||>, "PublicFields" -> {"Properties"}, 
+    "State" -> "Idle", "Type" -> "Output", "UID" -> Null, 
+    "Notebook" -> "98aacd3b-3c11-4a3a-b657-51a2124fb769"|>}, 
+ "serializer" -> "jsfn4"|>

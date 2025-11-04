@@ -1,0 +1,1759 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     73643,       1749]
+NotebookOptionsPosition[     60593,       1601]
+NotebookOutlinePosition[     61025,       1618]
+CellTagsIndexPosition[     60982,       1615]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{"Manipulate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"sol", " ", "=", " ", 
+     RowBox[{"NDSolveValue", "[", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{
+         RowBox[{
+          RowBox[{
+           RowBox[{"v", "*", "n", "*", 
+            RowBox[{"a", "^", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"(", 
+                RowBox[{"1", "-", 
+                 RowBox[{"2", "n"}]}], ")"}], "/", "n"}], ")"}]}], "*", 
+            RowBox[{
+             RowBox[{"y", "[", "t", "]"}], "^", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"(", 
+                RowBox[{"n", "+", "1"}], ")"}], "/", "n"}], ")"}]}], "*", 
+            RowBox[{
+             RowBox[{"y", "''"}], "[", "t", "]"}]}], "+", 
+           RowBox[{
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"t", "^", "2"}], "-", "1"}], ")"}], "*", 
+            RowBox[{
+             RowBox[{"y", "'"}], "[", "t", "]"}]}], "-", 
+           RowBox[{
+            RowBox[{"t", "^", 
+             RowBox[{"(", 
+              RowBox[{"2", "*", 
+               RowBox[{"n", "/", 
+                RowBox[{"(", 
+                 RowBox[{"n", "+", "1"}], ")"}]}]}], ")"}]}], "*", 
+            RowBox[{"y", "[", "t", "]"}]}]}], "==", "0"}], ",", " ", 
+         RowBox[{
+          RowBox[{"y", "[", "1", "]"}], "==", "0"}], ",", " ", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"y", "'"}], "[", "0", "]"}], "==", 
+          RowBox[{
+           RowBox[{"-", 
+            RowBox[{"a", "^", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{"2", "*", "n"}], "-", "1"}], ")"}], "/", "n"}], 
+              ")"}]}]}], "/", 
+           RowBox[{"(", 
+            RowBox[{"v", "*", 
+             RowBox[{"dzeta", "^", 
+              RowBox[{"(", 
+               RowBox[{"1", "/", "n"}], ")"}]}]}], ")"}]}]}]}], "}"}], ",", 
+       " ", 
+       RowBox[{"{", 
+        RowBox[{
+         RowBox[{"y", "[", "t", "]"}], ",", " ", 
+         RowBox[{
+          RowBox[{"y", "'"}], "[", "t", "]"}]}], "}"}], ",", " ", 
+       RowBox[{"{", 
+        RowBox[{"t", ",", " ", "0", ",", " ", "1"}], "}"}]}], "]"}]}], ";", 
+    " ", 
+    RowBox[{"Plot", "[", 
+     RowBox[{"sol", ",", 
+      RowBox[{"{", 
+       RowBox[{"t", ",", "0", ",", "1"}], "}"}], ",", 
+      RowBox[{"GridLines", "->", "Automatic"}]}], "]"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"v", ",", "1.0", ",", "\"\<v\>\""}], "}"}], ",", "0.1", ",", 
+     "5", ",", 
+     RowBox[{"Appearance", "->", "\"\<Labeled\>\""}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"n", ",", "2", ",", "\"\<n\>\""}], "}"}], ",", "0.5", ",", "5", 
+     ",", 
+     RowBox[{"Appearance", "->", "\"\<Labeled\>\""}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"a", ",", "1.0", ",", "\"\<a\>\""}], "}"}], ",", "0.1", ",", 
+     "5", ",", 
+     RowBox[{"Appearance", "->", "\"\<Labeled\>\""}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"dzeta", ",", "0.65", ",", "\"\<dzeta\>\""}], "}"}], ",", "0.1",
+      ",", "2", ",", 
+     RowBox[{"Appearance", "->", "\"\<Labeled\>\""}]}], "}"}]}], 
+  "]"}]], "Input",
+ CellChangeTimes->{{3.970893978311325*^9, 3.970894065448227*^9}, {
+   3.97089410516078*^9, 3.970894203237915*^9}, {3.9708942663262253`*^9, 
+   3.9708943276092625`*^9}, {3.970894360873398*^9, 3.970894360965496*^9}, {
+   3.970894531241972*^9, 3.9708945450641975`*^9}, {3.970894578072668*^9, 
+   3.9708947040092106`*^9}, {3.9708947394998856`*^9, 3.970894806426691*^9}, {
+   3.9708948857417946`*^9, 3.970895024058069*^9}, {3.970895078520336*^9, 
+   3.97089507856654*^9}, 3.97089513546649*^9, {3.970895185052391*^9, 
+   3.970895185210724*^9}, {3.970895217945307*^9, 3.9708952360419292`*^9}},
+ CellLabel->
+  "In[136]:=",ExpressionUUID->"3407e0b6-1620-5842-88cf-d08ef529b5bd"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`a$$ = 2.41, $CellContext`dzeta$$ = 
+    1.2240000000000002`, $CellContext`n$$ = 2.42, $CellContext`v$$ = 2.15, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`v$$], 1., "v"}, 0.1, 5, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`n$$], 2, "n"}, 0.5, 5, ControlType -> Manipulator}, {{
+       Hold[$CellContext`a$$], 1., "a"}, 0.1, 5, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`dzeta$$], 0.65, "dzeta"}, 0.1, 2, ControlType -> 
+      Manipulator}}, Typeset`size$$ = {
+    360., {103.86073160354464`, 109.59266540754071`}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`a$$ = 1., $CellContext`dzeta$$ = 
+        0.65, $CellContext`n$$ = 2, $CellContext`v$$ = 1.}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, 
+      "Body" :> ($CellContext`sol = 
+        NDSolveValue[{$CellContext`v$$ $CellContext`n$$ $CellContext`a$$^((1 - 
+                2 $CellContext`n$$)/$CellContext`n$$) \
+$CellContext`y[$CellContext`t]^(($CellContext`n$$ + 1)/$CellContext`n$$) 
+             Derivative[
+              2][$CellContext`y][$CellContext`t] + ($CellContext`t^2 - 1) 
+             Derivative[1][$CellContext`y][$CellContext`t] - $CellContext`t^(
+              2 ($CellContext`n$$/($CellContext`n$$ + 
+               1))) $CellContext`y[$CellContext`t] == 0, $CellContext`y[1] == 
+           0, Derivative[1][$CellContext`y][
+            0] == (-$CellContext`a$$^((2 $CellContext`n$$ - 
+                1)/$CellContext`n$$))/($CellContext`v$$ $CellContext`dzeta$$^(
+              1/$CellContext`n$$))}, {
+           $CellContext`y[$CellContext`t], 
+           Derivative[1][$CellContext`y][$CellContext`t]}, {$CellContext`t, 0,
+            1}]; Plot[$CellContext`sol, {$CellContext`t, 0, 1}, GridLines -> 
+         Automatic]), 
+      "Specifications" :> {{{$CellContext`v$$, 1., "v"}, 0.1, 5, Appearance -> 
+         "Labeled"}, {{$CellContext`n$$, 2, "n"}, 0.5, 5, Appearance -> 
+         "Labeled"}, {{$CellContext`a$$, 1., "a"}, 0.1, 5, Appearance -> 
+         "Labeled"}, {{$CellContext`dzeta$$, 0.65, "dzeta"}, 0.1, 2, 
+         Appearance -> "Labeled"}}, "Options" :> {}, "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {188.12157144729463`, 193.8535052512907}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  3.970894678610096*^9, 3.970894780902628*^9, 3.9708950257844296`*^9, 
+   3.9708950793203354`*^9, 3.9708951384599457`*^9, {3.970895222057869*^9, 
+   3.970895237635538*^9}},
+ CellLabel->
+  "Out[136]=",ExpressionUUID->"9e244224-5518-f942-a50d-eae05ad3d5dc"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", RowBox[{\\\"3\\\", \\\"/\\\", \\\"2\\\"}]]]\\) \
+encountered.\"", 2, 137, 8501, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952379682617`*^9},
+ CellLabel->"",ExpressionUUID->"50782c92-87bf-e84f-9db0-2f771780413b"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8502, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952379722633`*^9},
+ CellLabel->"",ExpressionUUID->"bb287814-3d0d-514c-8b54-8582ad4c452e"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", RowBox[{\\\"3\\\", \\\"/\\\", \\\"2\\\"}]]]\\) \
+encountered.\"", 2, 137, 8503, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952379752636`*^9},
+ CellLabel->"",ExpressionUUID->"0018ee62-d46f-3c44-9353-288a59d5e74d"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8504, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.97089523797727*^9},
+ CellLabel->"",ExpressionUUID->"396e23a1-c5c9-eb47-a714-bf8379470482"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", RowBox[{\\\"5\\\", \\\"/\\\", \\\"2\\\"}]]]\\) \
+encountered.\"", 2, 137, 8505, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952379802647`*^9},
+ CellLabel->"",ExpressionUUID->"a5321252-a319-094f-8ba8-f9ed86172c15"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Power\\\", \\\"::\\\", \
+\\\"infy\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 137, 8506, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895237983265*^9},
+ CellLabel->"",ExpressionUUID->"e8ff47f4-6587-3448-85c9-6b44fc04aa31"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8507, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952379862633`*^9},
+ CellLabel->"",ExpressionUUID->"20ae1e1a-e3ca-8442-afe2-c1c4339729fa"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Infinity\\\", \
+\\\"::\\\", \\\"indet\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8508, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.97089523799028*^9},
+ CellLabel->"",ExpressionUUID->"18766035-13a4-bd4d-bfc8-72f9cafaa94a"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "ndnum", 
+   "\"Encountered non-numerical value for a derivative at \\!\\(\\*RowBox[{\\\
+\"t\\\"}]\\) == \\!\\(\\*RowBox[{\\\"0.`\\\"}]\\).\"", 2, 137, 8509, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952379927998`*^9},
+ CellLabel->"",ExpressionUUID->"e2d7d1b9-bf27-5345-915e-705d7125258a"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8510, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952380098*^9},
+ CellLabel->"",ExpressionUUID->"c880305d-c52e-5645-8a2c-10202447d436"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8511, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895238013813*^9},
+ CellLabel->"",ExpressionUUID->"7d886546-6d90-ca47-8b74-46c434149c16"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.02042859183673469`\\\"}]\\) cannot be used as a \
+variable.\"", 2, 137, 8512, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895238024805*^9},
+ CellLabel->"",ExpressionUUID->"5e4471b8-bc44-904b-9714-17f4d173d111"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NDSolveValue\\\", \
+\\\"::\\\", \\\"dsvar\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8513, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895238027622*^9},
+ CellLabel->"",ExpressionUUID->"07bf3736-858a-ed41-bc85-9591ca1c5ef4"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.8064516129032262`\\\"]]\\) encountered.\"", 
+   2, 137, 8540, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952422608147`*^9},
+ CellLabel->"",ExpressionUUID->"aa15b911-84d7-bd40-981c-0fef32dec134"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8541, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952422648144`*^9},
+ CellLabel->"",ExpressionUUID->"13bcfec7-d61b-3945-b693-208aa14c662f"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.8064516129032262`\\\"]]\\) encountered.\"", 
+   2, 137, 8542, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952422678146`*^9},
+ CellLabel->"",ExpressionUUID->"3bc8a8d3-812f-5646-bb7a-9035319b0233"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8543, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895242270815*^9},
+ CellLabel->"",ExpressionUUID->"96c6518a-6d0e-c043-a13c-3f0409a4a018"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"2.806451612903226`\\\"]]\\) encountered.\"", 
+   2, 137, 8544, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895242272814*^9},
+ CellLabel->"",ExpressionUUID->"419834e5-63ee-e94f-8841-bd95d0eeb3ac"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Power\\\", \\\"::\\\", \
+\\\"infy\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 137, 8545, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952422758217`*^9},
+ CellLabel->"",ExpressionUUID->"a4fe53a8-0a2b-2e4c-b052-dd3a8feadcd4"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8546, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952422778244`*^9},
+ CellLabel->"",ExpressionUUID->"3fc63a41-abe2-5b45-bb62-26bf5ea6bc01"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Infinity\\\", \
+\\\"::\\\", \\\"indet\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8547, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895242280815*^9},
+ CellLabel->"",ExpressionUUID->"9a3f4e34-74a2-c849-b6ae-73c649aa9e85"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "ndnum", 
+   "\"Encountered non-numerical value for a derivative at \\!\\(\\*RowBox[{\\\
+\"t\\\"}]\\) == \\!\\(\\*RowBox[{\\\"0.`\\\"}]\\).\"", 2, 137, 8548, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952422838135`*^9},
+ CellLabel->"",ExpressionUUID->"25e7feba-ba97-e94a-bc07-b25117f15583"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8549, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895242299814*^9},
+ CellLabel->"",ExpressionUUID->"3660e6d1-8f9f-ea44-bcb8-7cd864cbd005"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8550, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895242304821*^9},
+ CellLabel->"",ExpressionUUID->"92e6d99a-be81-6848-bb1d-56b26fb6e33b"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.02042859183673469`\\\"}]\\) cannot be used as a \
+variable.\"", 2, 137, 8551, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952423153343`*^9},
+ CellLabel->"",ExpressionUUID->"0f28bfe3-223c-5347-a34f-9eb13b4409ae"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NDSolveValue\\\", \
+\\\"::\\\", \\\"dsvar\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8552, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952423173447`*^9},
+ CellLabel->"",ExpressionUUID->"a6865ccf-39f5-6945-a8cb-e48729dc0ddf"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.8064516129032262`\\\"]]\\) encountered.\"", 
+   2, 137, 8566, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952442682095`*^9},
+ CellLabel->"",ExpressionUUID->"e070ca96-33c0-b94f-a11b-52ec915251e7"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8567, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895244272213*^9},
+ CellLabel->"",ExpressionUUID->"60227f85-e2b9-3445-93b0-88cec4690d4c"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.8064516129032262`\\\"]]\\) encountered.\"", 
+   2, 137, 8568, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895244275202*^9},
+ CellLabel->"",ExpressionUUID->"be5b7a37-af95-7a4d-a1c1-9f6b46b19967"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8569, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952442782135`*^9},
+ CellLabel->"",ExpressionUUID->"c40ead34-7b0f-2247-ab5f-10f82de97f96"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"2.806451612903226`\\\"]]\\) encountered.\"", 
+   2, 137, 8570, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952442802105`*^9},
+ CellLabel->"",ExpressionUUID->"5f9e2786-2dd8-8d4f-bfd2-f60000550218"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Power\\\", \\\"::\\\", \
+\\\"infy\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 137, 8571, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952442831993`*^9},
+ CellLabel->"",ExpressionUUID->"9f16fd49-3754-9649-a24a-8eefe52c2267"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8572, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895244286211*^9},
+ CellLabel->"",ExpressionUUID->"02a53d15-322b-9a4a-ba0f-caa792f2b35d"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Infinity\\\", \
+\\\"::\\\", \\\"indet\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8573, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.97089524428821*^9},
+ CellLabel->"",ExpressionUUID->"8f3c9589-a917-d94c-9da3-8383f0066beb"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "ndnum", 
+   "\"Encountered non-numerical value for a derivative at \\!\\(\\*RowBox[{\\\
+\"t\\\"}]\\) == \\!\\(\\*RowBox[{\\\"0.`\\\"}]\\).\"", 2, 137, 8574, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895244291212*^9},
+ CellLabel->"",ExpressionUUID->"5ea16307-aef0-fb4b-b6cd-9bfbfa306633"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8575, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895244307213*^9},
+ CellLabel->"",ExpressionUUID->"4c322c36-38de-f34c-b370-324900924264"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8576, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952443122253`*^9},
+ CellLabel->"",ExpressionUUID->"b4ebd708-a2b3-464d-a681-f66de8da15be"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.02042859183673469`\\\"}]\\) cannot be used as a \
+variable.\"", 2, 137, 8577, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952443152275`*^9},
+ CellLabel->"",ExpressionUUID->"515b24fd-3870-f743-b244-23638be236f2"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NDSolveValue\\\", \
+\\\"::\\\", \\\"dsvar\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8578, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895244326235*^9},
+ CellLabel->"",ExpressionUUID->"3712d69e-1d2a-2147-bae2-0e59754873a0"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.8064516129032262`\\\"]]\\) encountered.\"", 
+   2, 137, 8592, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.97089524616185*^9},
+ CellLabel->"",ExpressionUUID->"18052e37-6202-da46-952b-1a0d0ba46559"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8593, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952461658516`*^9},
+ CellLabel->"",ExpressionUUID->"b8341a65-cd8a-1141-bc97-b16e468ef107"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.8064516129032262`\\\"]]\\) encountered.\"", 
+   2, 137, 8594, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895246168852*^9},
+ CellLabel->"",ExpressionUUID->"0abded3d-9709-9d44-a407-9f269f1b809d"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8595, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.97089524617185*^9},
+ CellLabel->"",ExpressionUUID->"f60f1556-5ab9-3340-a76c-87d8377b5ff5"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"2.806451612903226`\\\"]]\\) encountered.\"", 
+   2, 137, 8596, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895246174856*^9},
+ CellLabel->"",ExpressionUUID->"96763677-fbe8-ba44-b63e-143ad2db48e9"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Power\\\", \\\"::\\\", \
+\\\"infy\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 137, 8597, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895246176861*^9},
+ CellLabel->"",ExpressionUUID->"2a035c34-6cc7-4d4e-9383-a8c30425a886"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8598, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952461798496`*^9},
+ CellLabel->"",ExpressionUUID->"70527f20-728f-8142-9b3f-5208d31e14d9"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Infinity\\\", \
+\\\"::\\\", \\\"indet\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8599, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895246182852*^9},
+ CellLabel->"",ExpressionUUID->"7542d52f-5cbc-8741-b251-12b8b90b0a14"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "ndnum", 
+   "\"Encountered non-numerical value for a derivative at \\!\\(\\*RowBox[{\\\
+\"t\\\"}]\\) == \\!\\(\\*RowBox[{\\\"0.`\\\"}]\\).\"", 2, 137, 8600, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895246185856*^9},
+ CellLabel->"",ExpressionUUID->"98326b2f-72f4-cc41-ba91-bc6108712e6f"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8601, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952462008495`*^9},
+ CellLabel->"",ExpressionUUID->"b9048d03-85d5-a04b-9172-b5e575cda527"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8602, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895246204857*^9},
+ CellLabel->"",ExpressionUUID->"4efd16e1-1d8a-4a41-ae56-6cdf20680596"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.02042859183673469`\\\"}]\\) cannot be used as a \
+variable.\"", 2, 137, 8603, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952462078495`*^9},
+ CellLabel->"",ExpressionUUID->"64e3a6f3-36d8-ce42-aa3a-db894c3fbeeb"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NDSolveValue\\\", \
+\\\"::\\\", \\\"dsvar\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8604, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895246218857*^9},
+ CellLabel->"",ExpressionUUID->"c85957cb-f964-044c-86f5-7dd0162a6889"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.8064516129032262`\\\"]]\\) encountered.\"", 
+   2, 137, 8618, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952482528553`*^9},
+ CellLabel->"",ExpressionUUID->"d699632e-47f9-9c44-9c66-884db5724371"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8619, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952482568436`*^9},
+ CellLabel->"",ExpressionUUID->"cb2208fb-e5fe-2e49-9544-33333b80089a"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.8064516129032262`\\\"]]\\) encountered.\"", 
+   2, 137, 8620, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952482598534`*^9},
+ CellLabel->"",ExpressionUUID->"5b11dd8f-b39d-354e-a4bb-13417d377931"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8621, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895248261854*^9},
+ CellLabel->"",ExpressionUUID->"6dfabaa3-88ce-c840-b42c-afd23682a45a"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"2.806451612903226`\\\"]]\\) encountered.\"", 
+   2, 137, 8622, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952482648544`*^9},
+ CellLabel->"",ExpressionUUID->"0f990112-783c-0b42-a9ce-b6b2acbb199c"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Power\\\", \\\"::\\\", \
+\\\"infy\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 137, 8623, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895248267853*^9},
+ CellLabel->"",ExpressionUUID->"2f2949d4-963a-a944-a164-51e3a1126e63"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8624, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895248270851*^9},
+ CellLabel->"",ExpressionUUID->"2411ff87-115a-2043-bd4c-6d0c55e365c5"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Infinity\\\", \
+\\\"::\\\", \\\"indet\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8625, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895248273844*^9},
+ CellLabel->"",ExpressionUUID->"c4e82709-4141-f24c-bc57-4ac57242caef"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "ndnum", 
+   "\"Encountered non-numerical value for a derivative at \\!\\(\\*RowBox[{\\\
+\"t\\\"}]\\) == \\!\\(\\*RowBox[{\\\"0.`\\\"}]\\).\"", 2, 137, 8626, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952482768536`*^9},
+ CellLabel->"",ExpressionUUID->"bdfbe138-0f59-bd4f-821b-26cbb3a7dddf"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8627, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895248291853*^9},
+ CellLabel->"",ExpressionUUID->"05355d0b-f839-354d-8a92-02a37566eb48"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8628, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895248296854*^9},
+ CellLabel->"",ExpressionUUID->"ad91fc19-eada-944c-aae0-dea11150ec8e"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.02042859183673469`\\\"}]\\) cannot be used as a \
+variable.\"", 2, 137, 8629, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952483078537`*^9},
+ CellLabel->"",ExpressionUUID->"9cdde685-4050-3b4a-b2e3-c0198384c4a9"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NDSolveValue\\\", \
+\\\"::\\\", \\\"dsvar\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8630, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952483108425`*^9},
+ CellLabel->"",ExpressionUUID->"10498a7c-f9be-2347-a9fe-8ee85839b9df"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.4081632653061225`\\\"]]\\) encountered.\"", 
+   2, 137, 8657, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250047245*^9},
+ CellLabel->"",ExpressionUUID->"0f5684e7-1179-b74f-bbcf-de2c278743de"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8658, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952500512447`*^9},
+ CellLabel->"",ExpressionUUID->"5ce63d8d-3a8b-de45-ac47-91550f2cad09"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.4081632653061225`\\\"]]\\) encountered.\"", 
+   2, 137, 8659, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250054245*^9},
+ CellLabel->"",ExpressionUUID->"365013f9-65be-d647-b1c9-b58760c319ee"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8660, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952500567493`*^9},
+ CellLabel->"",ExpressionUUID->"cee05001-85a1-104b-832a-fe29d83e9640"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"2.4081632653061225`\\\"]]\\) encountered.\"", 
+   2, 137, 8661, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250059763*^9},
+ CellLabel->"",ExpressionUUID->"f514e29c-29e7-c744-96ea-65e15d3e2a02"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Power\\\", \\\"::\\\", \
+\\\"infy\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 137, 8662, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250061756*^9},
+ CellLabel->"",ExpressionUUID->"321b9b3a-f5a9-c641-8a81-d72f7201e6fb"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8663, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952500647564`*^9},
+ CellLabel->"",ExpressionUUID->"b645be14-6bac-6643-96b8-c3c869986d14"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Infinity\\\", \
+\\\"::\\\", \\\"indet\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8664, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250067749*^9},
+ CellLabel->"",ExpressionUUID->"37fc2e06-daa6-984e-923a-5671dfe3a25a"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "ndnum", 
+   "\"Encountered non-numerical value for a derivative at \\!\\(\\*RowBox[{\\\
+\"t\\\"}]\\) == \\!\\(\\*RowBox[{\\\"0.`\\\"}]\\).\"", 2, 137, 8665, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952500707474`*^9},
+ CellLabel->"",ExpressionUUID->"d3718a41-4f4e-5a4b-a912-2a9c79cef934"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8666, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250086748*^9},
+ CellLabel->"",ExpressionUUID->"0ce4b9ce-6741-434f-9822-51a9dc91024b"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8667, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952500907497`*^9},
+ CellLabel->"",ExpressionUUID->"4bd69f49-f9f5-7944-8f4c-ba5d85b42b3c"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.02042859183673469`\\\"}]\\) cannot be used as a \
+variable.\"", 2, 137, 8668, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250101753*^9},
+ CellLabel->"",ExpressionUUID->"35d1c5f0-8aab-974f-b6be-3b6c95d2dc01"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NDSolveValue\\\", \
+\\\"::\\\", \\\"dsvar\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8669, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250104748*^9},
+ CellLabel->"",ExpressionUUID->"66441449-a3e5-b043-b722-21d860075557"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8670, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250222431*^9},
+ CellLabel->"",ExpressionUUID->"4beb30cf-456f-9141-8232-8b5882122138"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8671, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250226433*^9},
+ CellLabel->"",ExpressionUUID->"3078f65f-1073-ad43-bcd1-04e176e1aa2b"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8672, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250229437*^9},
+ CellLabel->"",ExpressionUUID->"212aaf9a-c01c-544d-974e-8f7293061800"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8673, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952502324295`*^9},
+ CellLabel->"",ExpressionUUID->"05c6307a-85fb-cc44-89fb-54b9c870f9d1"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"2.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8674, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250235443*^9},
+ CellLabel->"",ExpressionUUID->"5d21cc44-d755-944a-9bf6-6c279ede5936"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Power\\\", \\\"::\\\", \
+\\\"infy\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 137, 8675, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250238432*^9},
+ CellLabel->"",ExpressionUUID->"df771387-70ec-774a-b2f7-fe43bdc51c91"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8676, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250241434*^9},
+ CellLabel->"",ExpressionUUID->"e25a329e-b82c-5446-ad81-bf8066df6ebe"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Infinity\\\", \
+\\\"::\\\", \\\"indet\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8677, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952502444344`*^9},
+ CellLabel->"",ExpressionUUID->"e749e0e8-5737-1849-99c6-6322dca50279"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "ndnum", 
+   "\"Encountered non-numerical value for a derivative at \\!\\(\\*RowBox[{\\\
+\"t\\\"}]\\) == \\!\\(\\*RowBox[{\\\"0.`\\\"}]\\).\"", 2, 137, 8678, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952502474327`*^9},
+ CellLabel->"",ExpressionUUID->"d0a41179-e555-a54c-8f7b-3bb5cdc95bc8"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8679, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952502649384`*^9},
+ CellLabel->"",ExpressionUUID->"3392be94-7781-1445-a0c8-5de1652d4813"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8680, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250268938*^9},
+ CellLabel->"",ExpressionUUID->"2636fa71-071d-7f44-9db4-f0a6b41f7b03"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.02042859183673469`\\\"}]\\) cannot be used as a \
+variable.\"", 2, 137, 8681, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250272938*^9},
+ CellLabel->"",ExpressionUUID->"17cb23d3-8f04-e24f-a939-e397a5337a00"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NDSolveValue\\\", \
+\\\"::\\\", \\\"dsvar\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8682, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250275942*^9},
+ CellLabel->"",ExpressionUUID->"d58e5d86-49e8-c64a-b56c-394ef1f686c2"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8683, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952503676224`*^9},
+ CellLabel->"",ExpressionUUID->"6cbe1e56-b926-374c-bb38-5a8800ddb8ef"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8684, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250371624*^9},
+ CellLabel->"",ExpressionUUID->"5ac0b754-36e9-8748-91ec-49557fc61eef"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8685, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250374634*^9},
+ CellLabel->"",ExpressionUUID->"b3c1ebdc-7f6d-994c-a0fc-80a35ec7382c"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8686, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250377634*^9},
+ CellLabel->"",ExpressionUUID->"44f549e7-ba4a-9d46-9c01-b89a8febd41b"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"2.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8687, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250379633*^9},
+ CellLabel->"",ExpressionUUID->"be4df35b-72bd-1c4c-a598-ab625c4fca34"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Power\\\", \\\"::\\\", \
+\\\"infy\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 137, 8688, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250382637*^9},
+ CellLabel->"",ExpressionUUID->"babf2faf-b43b-d24d-9a8d-55e2355d090a"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8689, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952503856335`*^9},
+ CellLabel->"",ExpressionUUID->"5ffd7d3e-e733-3b4e-b8f7-c2070375b2c6"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Infinity\\\", \
+\\\"::\\\", \\\"indet\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8690, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952503886337`*^9},
+ CellLabel->"",ExpressionUUID->"80a5868f-993d-544e-b650-4d672ead8b7a"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "ndnum", 
+   "\"Encountered non-numerical value for a derivative at \\!\\(\\*RowBox[{\\\
+\"t\\\"}]\\) == \\!\\(\\*RowBox[{\\\"0.`\\\"}]\\).\"", 2, 137, 8691, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250391634*^9},
+ CellLabel->"",ExpressionUUID->"b0bb866d-9cfc-b444-8ba0-9ef3a1a76614"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8692, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250399622*^9},
+ CellLabel->"",ExpressionUUID->"e371d431-1ceb-fe45-aee6-24258597ddb7"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8693, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250402622*^9},
+ CellLabel->"",ExpressionUUID->"5b30b920-18ed-7b46-8f98-cd919f15f729"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.02042859183673469`\\\"}]\\) cannot be used as a \
+variable.\"", 2, 137, 8694, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250405634*^9},
+ CellLabel->"",ExpressionUUID->"d7a08ec8-0aad-6b44-9e7f-e6a1b3b01e52"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NDSolveValue\\\", \
+\\\"::\\\", \\\"dsvar\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8695, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895250408634*^9},
+ CellLabel->"",ExpressionUUID->"4bb5920a-83f3-dc4c-b8cf-9d5cd0e7eaa4"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8709, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895251498377*^9},
+ CellLabel->"",ExpressionUUID->"e80ef7f7-bbfd-8943-92a9-809da7bee36b"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8710, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895251502369*^9},
+ CellLabel->"",ExpressionUUID->"766a903d-a61f-ba40-9a32-2da10b534abb"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8711, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895251505369*^9},
+ CellLabel->"",ExpressionUUID->"0c0150f4-3e3b-8240-9565-373603dbe7e5"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8712, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952515083694`*^9},
+ CellLabel->"",ExpressionUUID->"246b530b-8006-6c47-ab23-db4c5b1d9e6f"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"2.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8713, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952515113754`*^9},
+ CellLabel->"",ExpressionUUID->"7b9d6fc0-0fe9-2248-8328-95ea6dc88df7"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Power\\\", \\\"::\\\", \
+\\\"infy\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 137, 8714, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895251513378*^9},
+ CellLabel->"",ExpressionUUID->"def63a65-7392-6d47-a9b0-fff8e472bdd5"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8715, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952515163784`*^9},
+ CellLabel->"",ExpressionUUID->"56c20f25-83eb-1e4b-90f9-4cbbbb8b34fa"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Infinity\\\", \
+\\\"::\\\", \\\"indet\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8716, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895251519369*^9},
+ CellLabel->"",ExpressionUUID->"98511d50-9c7c-a14b-ad86-e26d0c6af988"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "ndnum", 
+   "\"Encountered non-numerical value for a derivative at \\!\\(\\*RowBox[{\\\
+\"t\\\"}]\\) == \\!\\(\\*RowBox[{\\\"0.`\\\"}]\\).\"", 2, 137, 8717, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952515223694`*^9},
+ CellLabel->"",ExpressionUUID->"c80613e4-10b2-1b4b-8c0f-d796e863768a"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8718, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.97089525153837*^9},
+ CellLabel->"",ExpressionUUID->"2f847b67-f570-e04a-96c3-b7af6385a0fd"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8719, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952515423756`*^9},
+ CellLabel->"",ExpressionUUID->"99c8d851-d7bc-2a40-acc1-d50d03305608"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.02042859183673469`\\\"}]\\) cannot be used as a \
+variable.\"", 2, 137, 8720, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952515463753`*^9},
+ CellLabel->"",ExpressionUUID->"290b2ff6-90ff-dc48-b514-bc8b67916285"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NDSolveValue\\\", \
+\\\"::\\\", \\\"dsvar\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8721, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895251556383*^9},
+ CellLabel->"",ExpressionUUID->"465b3264-9e03-4b4c-a9f2-9f1c027d3e49"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8735, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895253021353*^9},
+ CellLabel->"",ExpressionUUID->"456efac3-be60-2248-aa7d-f4bab730696e"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8736, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952530253544`*^9},
+ CellLabel->"",ExpressionUUID->"39dc8bac-a2d7-4d48-b250-502ed473332b"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"1.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8737, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895253028343*^9},
+ CellLabel->"",ExpressionUUID->"0bd0cec1-2036-d348-90e3-9fa46d55f079"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8738, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952530313435`*^9},
+ CellLabel->"",ExpressionUUID->"38799555-3d69-f74b-8a94-18e586526905"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Power", "infy", 
+   "\"Infinite expression \\!\\(\\*FractionBox[\\\"1\\\", \
+SuperscriptBox[\\\"0.`\\\", \\\"2.4132231404958677`\\\"]]\\) encountered.\"", 
+   2, 137, 8739, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952530343533`*^9},
+ CellLabel->"",ExpressionUUID->"012d76c8-a395-e640-984e-559d1e32ff57"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Power\\\", \\\"::\\\", \
+\\\"infy\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 137, 8740, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952530373535`*^9},
+ CellLabel->"",ExpressionUUID->"a4ff4fe8-ec49-5343-8372-684cc087b70b"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Infinity", "indet", 
+   "\"Indeterminate expression \\!\\(\\*RowBox[{\\\"0.`\\\", \\\" \\\", \
+\\\"ComplexInfinity\\\"}]\\) encountered.\"", 2, 137, 8741, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895253040354*^9},
+ CellLabel->"",ExpressionUUID->"61c3fddd-6d76-1446-93ee-cfc02fd8e026"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Infinity\\\", \
+\\\"::\\\", \\\"indet\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8742, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952530423527`*^9},
+ CellLabel->"",ExpressionUUID->"8ebebbcd-8183-6f41-bd43-d56641ede1d9"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "ndnum", 
+   "\"Encountered non-numerical value for a derivative at \\!\\(\\*RowBox[{\\\
+\"t\\\"}]\\) == \\!\\(\\*RowBox[{\\\"0.`\\\"}]\\).\"", 2, 137, 8743, 
+   32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895253045353*^9},
+ CellLabel->"",ExpressionUUID->"e44fe217-ddf7-f440-a8b5-7d81e5a66f8a"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8744, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895253061369*^9},
+ CellLabel->"",ExpressionUUID->"68b01508-293f-344b-954a-fb773c4a57a5"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.000020428571428571424`\\\"}]\\) cannot be used \
+as a variable.\"", 2, 137, 8745, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.97089525306637*^9},
+ CellLabel->"",ExpressionUUID->"49a74377-2547-1c43-9259-f7787f230b40"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolveValue", "dsvar", 
+   "\"\\!\\(\\*RowBox[{\\\"0.02042859183673469`\\\"}]\\) cannot be used as a \
+variable.\"", 2, 137, 8746, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9708952530768986`*^9},
+ CellLabel->"",ExpressionUUID->"765936dd-a8dc-6e47-a75d-6a21d69b48d4"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NDSolveValue\\\", \
+\\\"::\\\", \\\"dsvar\\\"}], \\\"MessageName\\\"]\\) will be suppressed \
+during this calculation.\"", 2, 137, 8747, 32860572659641014864, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.970895253079899*^9},
+ CellLabel->"",ExpressionUUID->"0e8bd036-7d2e-c34c-afc6-469098969e59"]
+}, Open  ]]
+},
+WindowSize->{1014, 600.75},
+WindowMargins->{{-4.5, Automatic}, {Automatic, 57}},
+Magnification:>1. Inherited,
+FrontEndVersion->"14.3 for Microsoft Windows (64-bit) (July 8, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"008339c2-a6f4-364f-85a3-b09dedfbb64a"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 3985, 107, 202, "Input",ExpressionUUID->"3407e0b6-1620-5842-88cf-d08ef529b5bd"],
+Cell[4564, 131, 3640, 67, 398, "Output",ExpressionUUID->"9e244224-5518-f942-a50d-eae05ad3d5dc"],
+Cell[8207, 200, 417, 9, 37, "Message",ExpressionUUID->"50782c92-87bf-e84f-9db0-2f771780413b"],
+Cell[8627, 211, 391, 9, 26, "Message",ExpressionUUID->"bb287814-3d0d-514c-8b54-8582ad4c452e"],
+Cell[9021, 222, 417, 9, 37, "Message",ExpressionUUID->"0018ee62-d46f-3c44-9353-288a59d5e74d"],
+Cell[9441, 233, 388, 9, 26, "Message",ExpressionUUID->"396e23a1-c5c9-eb47-a714-bf8379470482"],
+Cell[9832, 244, 417, 9, 37, "Message",ExpressionUUID->"a5321252-a319-094f-8ba8-f9ed86172c15"],
+Cell[10252, 255, 432, 9, 26, "Message",ExpressionUUID->"e8ff47f4-6587-3448-85c9-6b44fc04aa31"],
+Cell[10687, 266, 391, 9, 26, "Message",ExpressionUUID->"20ae1e1a-e3ca-8442-afe2-c1c4339729fa"],
+Cell[11081, 277, 435, 9, 26, "Message",ExpressionUUID->"18766035-13a4-bd4d-bfc8-72f9cafaa94a"],
+Cell[11519, 288, 409, 9, 26, "Message",ExpressionUUID->"e2d7d1b9-bf27-5345-915e-705d7125258a"],
+Cell[11931, 299, 364, 8, 26, "Message",ExpressionUUID->"c880305d-c52e-5645-8a2c-10202447d436"],
+Cell[12298, 309, 366, 8, 26, "Message",ExpressionUUID->"7d886546-6d90-ca47-8b74-46c434149c16"],
+Cell[12667, 319, 362, 8, 26, "Message",ExpressionUUID->"5e4471b8-bc44-904b-9714-17f4d173d111"],
+Cell[13032, 329, 440, 9, 26, "Message",ExpressionUUID->"07bf3736-858a-ed41-bc85-9591ca1c5ef4"],
+Cell[13475, 340, 405, 9, 37, "Message",ExpressionUUID->"aa15b911-84d7-bd40-981c-0fef32dec134"],
+Cell[13883, 351, 391, 9, 26, "Message",ExpressionUUID->"13bcfec7-d61b-3945-b693-208aa14c662f"],
+Cell[14277, 362, 405, 9, 37, "Message",ExpressionUUID->"3bc8a8d3-812f-5646-bb7a-9035319b0233"],
+Cell[14685, 373, 389, 9, 26, "Message",ExpressionUUID->"96c6518a-6d0e-c043-a13c-3f0409a4a018"],
+Cell[15077, 384, 402, 9, 37, "Message",ExpressionUUID->"419834e5-63ee-e94f-8841-bd95d0eeb3ac"],
+Cell[15482, 395, 434, 9, 26, "Message",ExpressionUUID->"a4fe53a8-0a2b-2e4c-b052-dd3a8feadcd4"],
+Cell[15919, 406, 391, 9, 26, "Message",ExpressionUUID->"3fc63a41-abe2-5b45-bb62-26bf5ea6bc01"],
+Cell[16313, 417, 436, 9, 26, "Message",ExpressionUUID->"9a3f4e34-74a2-c849-b6ae-73c649aa9e85"],
+Cell[16752, 428, 409, 9, 26, "Message",ExpressionUUID->"25e7feba-ba97-e94a-bc07-b25117f15583"],
+Cell[17164, 439, 366, 8, 26, "Message",ExpressionUUID->"3660e6d1-8f9f-ea44-bcb8-7cd864cbd005"],
+Cell[17533, 449, 366, 8, 26, "Message",ExpressionUUID->"92e6d99a-be81-6848-bb1d-56b26fb6e33b"],
+Cell[17902, 459, 364, 8, 26, "Message",ExpressionUUID->"0f28bfe3-223c-5347-a34f-9eb13b4409ae"],
+Cell[18269, 469, 442, 9, 26, "Message",ExpressionUUID->"a6865ccf-39f5-6945-a8cb-e48729dc0ddf"],
+Cell[18714, 480, 405, 9, 37, "Message",ExpressionUUID->"e070ca96-33c0-b94f-a11b-52ec915251e7"],
+Cell[19122, 491, 389, 9, 26, "Message",ExpressionUUID->"60227f85-e2b9-3445-93b0-88cec4690d4c"],
+Cell[19514, 502, 403, 9, 37, "Message",ExpressionUUID->"be5b7a37-af95-7a4d-a1c1-9f6b46b19967"],
+Cell[19920, 513, 391, 9, 26, "Message",ExpressionUUID->"c40ead34-7b0f-2247-ab5f-10f82de97f96"],
+Cell[20314, 524, 404, 9, 37, "Message",ExpressionUUID->"5f9e2786-2dd8-8d4f-bfd2-f60000550218"],
+Cell[20721, 535, 434, 9, 26, "Message",ExpressionUUID->"9f16fd49-3754-9649-a24a-8eefe52c2267"],
+Cell[21158, 546, 389, 9, 26, "Message",ExpressionUUID->"02a53d15-322b-9a4a-ba0f-caa792f2b35d"],
+Cell[21550, 557, 435, 9, 26, "Message",ExpressionUUID->"8f3c9589-a917-d94c-9da3-8383f0066beb"],
+Cell[21988, 568, 407, 9, 26, "Message",ExpressionUUID->"5ea16307-aef0-fb4b-b6cd-9bfbfa306633"],
+Cell[22398, 579, 366, 8, 26, "Message",ExpressionUUID->"4c322c36-38de-f34c-b370-324900924264"],
+Cell[22767, 589, 368, 8, 26, "Message",ExpressionUUID->"b4ebd708-a2b3-464d-a681-f66de8da15be"],
+Cell[23138, 599, 364, 8, 26, "Message",ExpressionUUID->"515b24fd-3870-f743-b244-23638be236f2"],
+Cell[23505, 609, 440, 9, 26, "Message",ExpressionUUID->"3712d69e-1d2a-2147-bae2-0e59754873a0"],
+Cell[23948, 620, 402, 9, 37, "Message",ExpressionUUID->"18052e37-6202-da46-952b-1a0d0ba46559"],
+Cell[24353, 631, 391, 9, 26, "Message",ExpressionUUID->"b8341a65-cd8a-1141-bc97-b16e468ef107"],
+Cell[24747, 642, 403, 9, 37, "Message",ExpressionUUID->"0abded3d-9709-9d44-a407-9f269f1b809d"],
+Cell[25153, 653, 388, 9, 26, "Message",ExpressionUUID->"f60f1556-5ab9-3340-a76c-87d8377b5ff5"],
+Cell[25544, 664, 402, 9, 37, "Message",ExpressionUUID->"96763677-fbe8-ba44-b63e-143ad2db48e9"],
+Cell[25949, 675, 432, 9, 26, "Message",ExpressionUUID->"2a035c34-6cc7-4d4e-9383-a8c30425a886"],
+Cell[26384, 686, 391, 9, 26, "Message",ExpressionUUID->"70527f20-728f-8142-9b3f-5208d31e14d9"],
+Cell[26778, 697, 436, 9, 26, "Message",ExpressionUUID->"7542d52f-5cbc-8741-b251-12b8b90b0a14"],
+Cell[27217, 708, 407, 9, 26, "Message",ExpressionUUID->"98326b2f-72f4-cc41-ba91-bc6108712e6f"],
+Cell[27627, 719, 368, 8, 26, "Message",ExpressionUUID->"b9048d03-85d5-a04b-9172-b5e575cda527"],
+Cell[27998, 729, 366, 8, 26, "Message",ExpressionUUID->"4efd16e1-1d8a-4a41-ae56-6cdf20680596"],
+Cell[28367, 739, 364, 8, 26, "Message",ExpressionUUID->"64e3a6f3-36d8-ce42-aa3a-db894c3fbeeb"],
+Cell[28734, 749, 440, 9, 26, "Message",ExpressionUUID->"c85957cb-f964-044c-86f5-7dd0162a6889"],
+Cell[29177, 760, 405, 9, 37, "Message",ExpressionUUID->"d699632e-47f9-9c44-9c66-884db5724371"],
+Cell[29585, 771, 391, 9, 26, "Message",ExpressionUUID->"cb2208fb-e5fe-2e49-9544-33333b80089a"],
+Cell[29979, 782, 405, 9, 37, "Message",ExpressionUUID->"5b11dd8f-b39d-354e-a4bb-13417d377931"],
+Cell[30387, 793, 389, 9, 26, "Message",ExpressionUUID->"6dfabaa3-88ce-c840-b42c-afd23682a45a"],
+Cell[30779, 804, 404, 9, 37, "Message",ExpressionUUID->"0f990112-783c-0b42-a9ce-b6b2acbb199c"],
+Cell[31186, 815, 432, 9, 26, "Message",ExpressionUUID->"2f2949d4-963a-a944-a164-51e3a1126e63"],
+Cell[31621, 826, 389, 9, 26, "Message",ExpressionUUID->"2411ff87-115a-2043-bd4c-6d0c55e365c5"],
+Cell[32013, 837, 436, 9, 26, "Message",ExpressionUUID->"c4e82709-4141-f24c-bc57-4ac57242caef"],
+Cell[32452, 848, 409, 9, 26, "Message",ExpressionUUID->"bdfbe138-0f59-bd4f-821b-26cbb3a7dddf"],
+Cell[32864, 859, 366, 8, 26, "Message",ExpressionUUID->"05355d0b-f839-354d-8a92-02a37566eb48"],
+Cell[33233, 869, 366, 8, 26, "Message",ExpressionUUID->"ad91fc19-eada-944c-aae0-dea11150ec8e"],
+Cell[33602, 879, 364, 8, 26, "Message",ExpressionUUID->"9cdde685-4050-3b4a-b2e3-c0198384c4a9"],
+Cell[33969, 889, 442, 9, 26, "Message",ExpressionUUID->"10498a7c-f9be-2347-a9fe-8ee85839b9df"],
+Cell[34414, 900, 403, 9, 37, "Message",ExpressionUUID->"0f5684e7-1179-b74f-bbcf-de2c278743de"],
+Cell[34820, 911, 391, 9, 26, "Message",ExpressionUUID->"5ce63d8d-3a8b-de45-ac47-91550f2cad09"],
+Cell[35214, 922, 403, 9, 37, "Message",ExpressionUUID->"365013f9-65be-d647-b1c9-b58760c319ee"],
+Cell[35620, 933, 391, 9, 26, "Message",ExpressionUUID->"cee05001-85a1-104b-832a-fe29d83e9640"],
+Cell[36014, 944, 403, 9, 37, "Message",ExpressionUUID->"f514e29c-29e7-c744-96ea-65e15d3e2a02"],
+Cell[36420, 955, 432, 9, 26, "Message",ExpressionUUID->"321b9b3a-f5a9-c641-8a81-d72f7201e6fb"],
+Cell[36855, 966, 391, 9, 26, "Message",ExpressionUUID->"b645be14-6bac-6643-96b8-c3c869986d14"],
+Cell[37249, 977, 436, 9, 26, "Message",ExpressionUUID->"37fc2e06-daa6-984e-923a-5671dfe3a25a"],
+Cell[37688, 988, 409, 9, 26, "Message",ExpressionUUID->"d3718a41-4f4e-5a4b-a912-2a9c79cef934"],
+Cell[38100, 999, 366, 8, 26, "Message",ExpressionUUID->"0ce4b9ce-6741-434f-9822-51a9dc91024b"],
+Cell[38469, 1009, 368, 8, 26, "Message",ExpressionUUID->"4bd69f49-f9f5-7944-8f4c-ba5d85b42b3c"],
+Cell[38840, 1019, 362, 8, 26, "Message",ExpressionUUID->"35d1c5f0-8aab-974f-b6be-3b6c95d2dc01"],
+Cell[39205, 1029, 440, 9, 26, "Message",ExpressionUUID->"66441449-a3e5-b043-b722-21d860075557"],
+Cell[39648, 1040, 403, 9, 37, "Message",ExpressionUUID->"4beb30cf-456f-9141-8232-8b5882122138"],
+Cell[40054, 1051, 389, 9, 26, "Message",ExpressionUUID->"3078f65f-1073-ad43-bcd1-04e176e1aa2b"],
+Cell[40446, 1062, 403, 9, 37, "Message",ExpressionUUID->"212aaf9a-c01c-544d-974e-8f7293061800"],
+Cell[40852, 1073, 391, 9, 26, "Message",ExpressionUUID->"05c6307a-85fb-cc44-89fb-54b9c870f9d1"],
+Cell[41246, 1084, 403, 9, 37, "Message",ExpressionUUID->"5d21cc44-d755-944a-9bf6-6c279ede5936"],
+Cell[41652, 1095, 432, 9, 26, "Message",ExpressionUUID->"df771387-70ec-774a-b2f7-fe43bdc51c91"],
+Cell[42087, 1106, 389, 9, 26, "Message",ExpressionUUID->"e25a329e-b82c-5446-ad81-bf8066df6ebe"],
+Cell[42479, 1117, 438, 9, 26, "Message",ExpressionUUID->"e749e0e8-5737-1849-99c6-6322dca50279"],
+Cell[42920, 1128, 409, 9, 26, "Message",ExpressionUUID->"d0a41179-e555-a54c-8f7b-3bb5cdc95bc8"],
+Cell[43332, 1139, 368, 8, 26, "Message",ExpressionUUID->"3392be94-7781-1445-a0c8-5de1652d4813"],
+Cell[43703, 1149, 366, 8, 26, "Message",ExpressionUUID->"2636fa71-071d-7f44-9db4-f0a6b41f7b03"],
+Cell[44072, 1159, 362, 8, 26, "Message",ExpressionUUID->"17cb23d3-8f04-e24f-a939-e397a5337a00"],
+Cell[44437, 1169, 440, 9, 26, "Message",ExpressionUUID->"d58e5d86-49e8-c64a-b56c-394ef1f686c2"],
+Cell[44880, 1180, 405, 9, 37, "Message",ExpressionUUID->"6cbe1e56-b926-374c-bb38-5a8800ddb8ef"],
+Cell[45288, 1191, 389, 9, 26, "Message",ExpressionUUID->"5ac0b754-36e9-8748-91ec-49557fc61eef"],
+Cell[45680, 1202, 403, 9, 37, "Message",ExpressionUUID->"b3c1ebdc-7f6d-994c-a0fc-80a35ec7382c"],
+Cell[46086, 1213, 389, 9, 26, "Message",ExpressionUUID->"44f549e7-ba4a-9d46-9c01-b89a8febd41b"],
+Cell[46478, 1224, 403, 9, 37, "Message",ExpressionUUID->"be4df35b-72bd-1c4c-a598-ab625c4fca34"],
+Cell[46884, 1235, 432, 9, 26, "Message",ExpressionUUID->"babf2faf-b43b-d24d-9a8d-55e2355d090a"],
+Cell[47319, 1246, 391, 9, 26, "Message",ExpressionUUID->"5ffd7d3e-e733-3b4e-b8f7-c2070375b2c6"],
+Cell[47713, 1257, 438, 9, 26, "Message",ExpressionUUID->"80a5868f-993d-544e-b650-4d672ead8b7a"],
+Cell[48154, 1268, 407, 9, 26, "Message",ExpressionUUID->"b0bb866d-9cfc-b444-8ba0-9ef3a1a76614"],
+Cell[48564, 1279, 366, 8, 26, "Message",ExpressionUUID->"e371d431-1ceb-fe45-aee6-24258597ddb7"],
+Cell[48933, 1289, 366, 8, 26, "Message",ExpressionUUID->"5b30b920-18ed-7b46-8f98-cd919f15f729"],
+Cell[49302, 1299, 362, 8, 26, "Message",ExpressionUUID->"d7a08ec8-0aad-6b44-9e7f-e6a1b3b01e52"],
+Cell[49667, 1309, 440, 9, 26, "Message",ExpressionUUID->"4bb5920a-83f3-dc4c-b8cf-9d5cd0e7eaa4"],
+Cell[50110, 1320, 403, 9, 37, "Message",ExpressionUUID->"e80ef7f7-bbfd-8943-92a9-809da7bee36b"],
+Cell[50516, 1331, 389, 9, 26, "Message",ExpressionUUID->"766a903d-a61f-ba40-9a32-2da10b534abb"],
+Cell[50908, 1342, 403, 9, 37, "Message",ExpressionUUID->"0c0150f4-3e3b-8240-9565-373603dbe7e5"],
+Cell[51314, 1353, 391, 9, 26, "Message",ExpressionUUID->"246b530b-8006-6c47-ab23-db4c5b1d9e6f"],
+Cell[51708, 1364, 405, 9, 37, "Message",ExpressionUUID->"7b9d6fc0-0fe9-2248-8328-95ea6dc88df7"],
+Cell[52116, 1375, 432, 9, 26, "Message",ExpressionUUID->"def63a65-7392-6d47-a9b0-fff8e472bdd5"],
+Cell[52551, 1386, 391, 9, 26, "Message",ExpressionUUID->"56c20f25-83eb-1e4b-90f9-4cbbbb8b34fa"],
+Cell[52945, 1397, 436, 9, 26, "Message",ExpressionUUID->"98511d50-9c7c-a14b-ad86-e26d0c6af988"],
+Cell[53384, 1408, 409, 9, 26, "Message",ExpressionUUID->"c80613e4-10b2-1b4b-8c0f-d796e863768a"],
+Cell[53796, 1419, 365, 8, 26, "Message",ExpressionUUID->"2f847b67-f570-e04a-96c3-b7af6385a0fd"],
+Cell[54164, 1429, 368, 8, 26, "Message",ExpressionUUID->"99c8d851-d7bc-2a40-acc1-d50d03305608"],
+Cell[54535, 1439, 364, 8, 26, "Message",ExpressionUUID->"290b2ff6-90ff-dc48-b514-bc8b67916285"],
+Cell[54902, 1449, 440, 9, 26, "Message",ExpressionUUID->"465b3264-9e03-4b4c-a9f2-9f1c027d3e49"],
+Cell[55345, 1460, 403, 9, 37, "Message",ExpressionUUID->"456efac3-be60-2248-aa7d-f4bab730696e"],
+Cell[55751, 1471, 391, 9, 26, "Message",ExpressionUUID->"39dc8bac-a2d7-4d48-b250-502ed473332b"],
+Cell[56145, 1482, 403, 9, 37, "Message",ExpressionUUID->"0bd0cec1-2036-d348-90e3-9fa46d55f079"],
+Cell[56551, 1493, 391, 9, 26, "Message",ExpressionUUID->"38799555-3d69-f74b-8a94-18e586526905"],
+Cell[56945, 1504, 405, 9, 37, "Message",ExpressionUUID->"012d76c8-a395-e640-984e-559d1e32ff57"],
+Cell[57353, 1515, 434, 9, 26, "Message",ExpressionUUID->"a4ff4fe8-ec49-5343-8372-684cc087b70b"],
+Cell[57790, 1526, 389, 9, 26, "Message",ExpressionUUID->"61c3fddd-6d76-1446-93ee-cfc02fd8e026"],
+Cell[58182, 1537, 438, 9, 26, "Message",ExpressionUUID->"8ebebbcd-8183-6f41-bd43-d56641ede1d9"],
+Cell[58623, 1548, 407, 9, 26, "Message",ExpressionUUID->"e44fe217-ddf7-f440-a8b5-7d81e5a66f8a"],
+Cell[59033, 1559, 366, 8, 26, "Message",ExpressionUUID->"68b01508-293f-344b-954a-fb773c4a57a5"],
+Cell[59402, 1569, 365, 8, 26, "Message",ExpressionUUID->"49a74377-2547-1c43-9259-f7787f230b40"],
+Cell[59770, 1579, 364, 8, 26, "Message",ExpressionUUID->"765936dd-a8dc-6e47-a75d-6a21d69b48d4"],
+Cell[60137, 1589, 440, 9, 26, "Message",ExpressionUUID->"0e8bd036-7d2e-c34c-afc6-469098969e59"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+
